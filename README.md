@@ -1,1 +1,1 @@
-# openshift-hello-world-go
+# A Pod for OpenShift sample
